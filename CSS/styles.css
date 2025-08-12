@@ -1,0 +1,111 @@
+:root{
+    /*colores de identidad gráfica*/
+    /*las variables siempre empiezan con -- */
+    --color-azul-talento-tech: #4a00ff;
+    --color-blanco-talento-tech: #d1dbff;
+   --color-negro-talento-tech: black;
+   /*dimensiones de los tamaños de las fuente*/
+
+   --tamano-small-talento-tech: 14px;
+   --tamano-large-talento-tech: 30px;
+   --tamano-medium-talento-tech: 20px;
+}
+body{
+    margin: 0;
+    font-family: "Nunito Sans", sans-serif;
+}
+
+.login{
+display: grid;
+width: 100%;
+height: 100vh;
+place-items: center;
+}
+
+.form-container{
+display: grid;
+grid-template-rows: auto 1fr auto;
+width: 400px;
+justify-items: center;
+
+}
+
+.logo-tech{
+    width: 200px;
+    margin-bottom: 50px;
+    justify-self: center;
+    background: var(--color-azul-talento-tech);
+    border-radius: 10px;
+}
+
+.titulo{
+    font-size: var(--tamano-large-talento-tech);
+    margin-bottom: 24px;
+    text-align: center;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+input{
+    background-color: var(--color-blanco-talento-tech);
+    border: none;
+    border-radius: 10px;
+    height: 40px;
+    font-size: var(--tamano-medium-talento-tech);
+    padding: 6px 12px;
+    margin-bottom: 20px;
+}
+
+.primary-button{
+    background-color:var(--color-azul-talento-tech) ;
+    border-radius: 10px;
+    height: 40px;
+    cursor: pointer;
+    font-size: var(--tamano-medium-talento-tech);
+    font-weight: bold;
+    margin-top: 16px;
+    color: var(--color-blanco-talento-tech);
+    border: 0;
+}
+
+.flex-layout,{
+    display:flex;
+    flex-wrap: wrap;
+    min-height: 50vh;
+
+}
+
+.header, .footer{
+    flex-basis: 20%;
+    text-align: center;
+
+}
+
+.main{
+    flex-grow:1;
+
+}
+
+.siderbar{
+    flex-basis: 20px;
+    flex-shrink: 0;
+  
+}
+
+/*a la medida que quiera*/
+@media (max-width: 650px){
+    .main, .siderbar{
+        flex-basis: 100%;
+        background-color: cadetblue;
+
+    }
+    .siderbar{
+        order: 3;
+        width: 100%;
+            background-color: rgb(2, 139, 143);
+    }
+   
+}
